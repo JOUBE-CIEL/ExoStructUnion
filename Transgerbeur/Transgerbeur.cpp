@@ -7,30 +7,41 @@ void AffichageProgramme() {
 	cout << "----------- Transgerbeur -----------";
 }
 
+enum EtatContenu {vide, palette, rouleau};
+
+struct SPalette
+{
+	int Poids;
+	char* Reference[20];
+};
+
+struct SRouleau
+{
+	float longueur;
+	int Numero;
+};
+
+union UContenu
+{
+	SPalette palette;
+	SRouleau rouleau;
+};
+
+struct SCasier
+{
+	int px;
+	int py;
+	EtatContenu EtatContenu;
+	UContenu ContenuCas;
+};
+
+int CasTotal[9];
+
+
+
 int main() {
 
 	AffichageProgramme();
-
-	int px;
-	int py;
-	enum EtatContenu { c1 = 'vide', c2 = 'pal', c3 = 'rou' };
-	struct SCasier
-	{
-		struct 
-		{
-			int Poids;
-			char* Reference;
-		}palette;
-
-		struct
-		{
-			float longueur;
-			int Numero;
-		}numero;
-	};
-
-	int CasTotal[9];
-
 
 
 }
