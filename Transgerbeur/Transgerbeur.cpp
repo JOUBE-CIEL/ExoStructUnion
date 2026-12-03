@@ -5,6 +5,7 @@ using namespace std;
 
 void AffichageProgramme() {
 	cout << "----------- Transgerbeur -----------";
+	cout << "\n";
 }
 
 enum EtatContenu {vide, palette, rouleau};
@@ -71,6 +72,18 @@ int main() {
 	// Ajout de casiers aux tableau
 	TabCasiers[0] = c1;
 	TabCasiers[2] = c2;
+
+	// Affiche la taille de chaque élément précédent en octets
+
+	cout << sizeof(ro1);
+	cout << "\n";
+	cout << sizeof(pa1);
+	cout << "\n";
+	cout << sizeof(c1);
+	cout << "\n";
+	cout << sizeof(c2);
+	cout << "\n";
+	cout << sizeof(TabCasiers);
 
 }
 
